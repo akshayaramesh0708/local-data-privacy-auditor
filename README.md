@@ -122,3 +122,5 @@ This project is intended for educational and demonstration purposes. Detection i
 ---
 
 **Developed as a Python-based data privacy and security project.**
+# local-data-privacy-auditor
+A Python-based security tool that detects exposed secrets and personal information in files, masks sensitive values, and generates interactive security reports.
