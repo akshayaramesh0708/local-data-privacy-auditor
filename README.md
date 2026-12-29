@@ -66,7 +66,7 @@ Local data identifier/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/akshayaramesh0708/local-data-privacy-auditor.git
 ```
 
 ### 2. Navigate to the project folder
